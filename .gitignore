@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# Data & outputs
+cifar_exp/data/
+checkpoints/
+cifar_exp/checkpoints/
+outputs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
